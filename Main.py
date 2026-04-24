@@ -5,8 +5,8 @@ import os
 # 1. Inisialisasi FastAPI
 app = FastAPI()
 
-# 2. Path ke file JSON hasil scraper kamu
-DATA_PATH = r"E:\Kuliah\IPBD\L0224015_B_Responsi1_IPBD\data\scraped_wired.json"
+# 2. Path ke file JSON
+DATA_PATH = r"E:\Kuliah\IPBD\L0224015_B_Responsi1_IPBD\data\data.json"
 
 @app.get("/")
 def root():
@@ -14,14 +14,12 @@ def root():
 
 @app.get("/articles")
 def get_articles():
-    # Cek apakah file hasil scraping sudah ada
     if not os.path.exists(DATA_PATH):
         return {"error": f"File tidak ditemukan di {DATA_PATH}. Jalankan scraper dulu!"}
     
     try:
         with open(DATA_PATH, "r", encoding='utf-8') as f:
             data = json.load(f)
-            # Mengambil list 'articles' dari struktur JSON scraper kamu
             articles = data.get("articles", [])
             return articles
     except Exception as e:
