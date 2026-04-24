@@ -1,0 +1,357 @@
+{
+    "session_id": "wired_session_20260424_154945",
+    "timestamp": "2026-04-24T15:49:45.560643",
+    "articles_count": 50,
+    "articles": [
+        {
+            "title": "Newly Deciphered Sabotage Malware May Have Targeted Iran\u2019s Nuclear Program\u2014and Predates Stuxnet",
+            "url": "https://www.wired.com/story/fast16-malware-stuxnet-precursor-iran-nuclear-attack/",
+            "author": "ANDY GREENBERG",
+            "scraped_at": "2026-04-24T15:48:33.527691",
+            "source": "Wired.com"
+        },
+        {
+            "title": "AI Tools Are Helping Mediocre North Korean Hackers Steal Millions",
+            "url": "https://www.wired.com/story/ai-tools-are-helping-mediocre-north-korean-hackers-steal-millions/",
+            "author": "ANDY GREENBERG AND MATT BURGESS",
+            "scraped_at": "2026-04-24T15:48:33.619813",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Mozilla Used Anthropic\u2019s Mythos to Find and Fix 271 Bugs in Firefox",
+            "url": "https://www.wired.com/story/mozilla-used-anthropics-mythos-to-find-271-bugs-in-firefox/",
+            "author": "LILY HAY NEWMAN",
+            "scraped_at": "2026-04-24T15:48:33.694440",
+            "source": "Wired.com"
+        },
+        {
+            "title": "It Takes 2 Minutes to Hack the EU\u2019s New Age-Verification App",
+            "url": "https://www.wired.com/story/security-news-this-week-it-takes-2-minutes-to-hack-the-eus-new-age-verification-app/",
+            "author": "DELL CAMERON, MADDY VARNER, ANDY GREENBERG, AND ANDREW COUTS",
+            "scraped_at": "2026-04-24T15:48:33.841650",
+            "source": "Wired.com"
+        },
+        {
+            "title": "The Dumbest Hack of the Year Exposed a Very Real Problem",
+            "url": "https://www.wired.com/story/crosswalk-city-hack-cybersecurity-lessons/",
+            "author": "PARESH DAVE",
+            "scraped_at": "2026-04-24T15:48:33.962637",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Your Push Notifications Aren\u2019t Safe From the FBI",
+            "url": "https://www.wired.com/story/security-news-this-week-your-push-notifications-arent-safe-from-the-fbi/",
+            "author": "MATT BURGESS, MADDY VARNER, LILY HAY NEWMAN, AND DELL CAMERON",
+            "scraped_at": "2026-04-24T15:48:34.106435",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Anthropic\u2019s Mythos Will Force a Cybersecurity Reckoning\u2014Just Not the One You Think",
+            "url": "https://www.wired.com/story/anthropics-mythos-will-force-a-cybersecurity-reckoning-just-not-the-one-you-think/",
+            "author": "LILY HAY NEWMAN",
+            "scraped_at": "2026-04-24T15:48:34.258754",
+            "source": "Wired.com"
+        },
+        {
+            "title": "They Built a Legendary Privacy Tool. Now They\u2019re Sworn Enemies",
+            "url": "https://www.wired.com/story/they-built-privacy-tool-grapheneos-now-sworn-enemies/",
+            "author": "TIFFANY NG",
+            "scraped_at": "2026-04-24T15:48:34.366740",
+            "source": "Wired.com"
+        },
+        {
+            "title": "The Weird, Twisting Tale of How China Spied on Alysa Liu and Her Dad",
+            "url": "https://www.wired.com/story/the-weird-twisting-tale-of-how-china-spied-on-alysa-liu-and-her-dad/",
+            "author": "TIMOTHY MCLAUGHLIN",
+            "scraped_at": "2026-04-24T15:48:34.476927",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Republican Mutiny Sinks Trump's Push to Extend Warrantless Surveillance",
+            "url": "https://www.wired.com/story/republican-mutiny-sinks-trumps-push-to-extend-warrantless-surveillance/",
+            "author": "DELL CAMERON",
+            "scraped_at": "2026-04-24T15:48:34.600349",
+            "source": "Wired.com"
+        },
+        {
+            "title": "The Shocking Secrets of Madison Square Garden\u2019s Surveillance Machine",
+            "url": "https://www.wired.com/story/madison-square-garden-jim-dolan-surveillance-machine/",
+            "author": "NOAH SHACHTMAN AND ROBERT SILVERMAN",
+            "scraped_at": "2026-04-24T15:48:34.727052",
+            "source": "Wired.com"
+        },
+        {
+            "title": "How the Internet Broke Everyone\u2019s Bullshit Detectors",
+            "url": "https://www.wired.com/story/how-the-internet-broke-everyones-bullshit-detectors/",
+            "author": "GIA CHAUDRY",
+            "scraped_at": "2026-04-24T15:48:34.859823",
+            "source": "Wired.com"
+        },
+        {
+            "title": "How to Organize Safely in the Age of Surveillance",
+            "url": "https://www.wired.com/story/how-to-organize-safely-in-the-age-of-surveillance/",
+            "author": "ANDY GREENBERG AND LILY HAY NEWMAN",
+            "scraped_at": "2026-04-24T15:48:34.987398",
+            "source": "Wired.com"
+        },
+        {
+            "title": "How to Protest Safely in the Age of Surveillance",
+            "url": "https://www.wired.com/story/how-to-protest-safely-surveillance-digital-privacy/",
+            "author": "ANDY GREENBERG AND LILY HAY NEWMAN",
+            "scraped_at": "2026-04-24T15:48:35.077785",
+            "source": "Wired.com"
+        },
+        {
+            "title": "8 WhatsApp Features to Boost Your Security and Privacy",
+            "url": "https://www.wired.com/story/5-features-that-boost-security-and-privacy-on-whatsapp/",
+            "author": "KATE O'FLAHERTY",
+            "scraped_at": "2026-04-24T15:48:35.198636",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Meta Is Sued Over Scam Ads on Facebook and Instagram",
+            "url": "https://www.wired.com/story/meta-is-sued-over-scam-ads-on-facebook-and-instagram/",
+            "author": "MADDY VARNER",
+            "scraped_at": "2026-04-24T15:48:35.328281",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Europe\u2019s Online Age Verification App Is Here",
+            "url": "https://www.wired.com/story/europes-online-age-verification-app-is-here/",
+            "author": "VALENTINA NERI",
+            "scraped_at": "2026-04-24T15:48:35.461551",
+            "source": "Wired.com"
+        },
+        {
+            "title": "The Deepfake Nudes Crisis in Schools Is Much Worse Than You Thought",
+            "url": "https://www.wired.com/story/deepfake-nudify-schools-global-crisis/",
+            "author": "MATT BURGESS",
+            "scraped_at": "2026-04-24T15:48:35.612985",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Telegram Is Still Hosting a Sanctioned $21 Billion Crypto Scammer Black Market",
+            "url": "https://www.wired.com/story/telegram-is-still-hosting-a-sanctioned-21-billion-crypto-scammer-black-market/",
+            "author": "ANDY GREENBERG",
+            "scraped_at": "2026-04-24T15:48:35.742410",
+            "source": "Wired.com"
+        },
+        {
+            "title": "In the Wake of Anthropic\u2019s Mythos, OpenAI Has a New Cybersecurity Model\u2014and Strategy",
+            "url": "https://www.wired.com/story/in-the-wake-of-anthropics-mythos-openai-has-a-new-cybersecurity-model-and-strategy/",
+            "author": "LILY HAY NEWMAN",
+            "scraped_at": "2026-04-24T15:48:35.841393",
+            "source": "Wired.com"
+        },
+        {
+            "title": "The FCC Has a Fast Lane for Complaints About Trump\u2019s Media Critics",
+            "url": "https://www.wired.com/story/the-fcc-has-a-fast-lane-for-complaints-about-trumps-media-critics/",
+            "author": "DELL CAMERON",
+            "scraped_at": "2026-04-24T15:48:35.917192",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Meta Is Warned That Facial Recognition Glasses Will Arm Sexual Predators",
+            "url": "https://www.wired.com/story/meta-ray-ban-oakley-smart-glasses-no-face-recognition-civil-society/",
+            "author": "DELL CAMERON",
+            "scraped_at": "2026-04-24T15:48:36.007127",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Politicians Are Spending More Money on Security as They Increasingly Become Targets",
+            "url": "https://www.wired.com/story/political-campaign-security-spending/",
+            "author": "MADDY VARNER",
+            "scraped_at": "2026-04-24T15:48:36.097540",
+            "source": "Wired.com"
+        },
+        {
+            "title": "\u2018We Were Not Ready for This\u2019: Lebanon's Emergency System Is Hanging by a Thread",
+            "url": "https://www.wired.com/story/we-were-not-ready-for-this-lebanons-emergency-system-is-hanging-by-a-thread/",
+            "author": "CARLA SERTIN",
+            "scraped_at": "2026-04-24T15:48:36.228864",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Men Are Buying Hacking Tools to Use Against Their Wives and Friends",
+            "url": "https://www.wired.com/story/men-are-buying-hacking-tools-to-use-against-their-wives-and-friends/",
+            "author": "MATT BURGESS",
+            "scraped_at": "2026-04-24T15:48:36.368655",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Iran-Linked Hackers Are Sabotaging US Energy and Water Infrastructure",
+            "url": "https://www.wired.com/story/iran-linked-hackers-are-sabotaging-us-energy-and-water-infrastructure/",
+            "author": "ANDY GREENBERG",
+            "scraped_at": "2026-04-24T15:48:36.475055",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Anthropic Teams Up With Its Rivals to Keep AI From Hacking Everything",
+            "url": "https://www.wired.com/story/anthropic-mythos-preview-project-glasswing/",
+            "author": "LILY HAY NEWMAN",
+            "scraped_at": "2026-04-24T15:48:36.562396",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Border Patrol Agents Sold Challenge Coins With Charlotte\u2019s Web Characters in Riot Gear",
+            "url": "https://www.wired.com/story/us-border-patrol-challenge-coins-nonprofits/",
+            "author": "MADDY VARNER",
+            "scraped_at": "2026-04-24T15:48:36.693687",
+            "source": "Wired.com"
+        },
+        {
+            "title": "The Hack That Exposed Syria\u2019s Sweeping Security Failures",
+            "url": "https://www.wired.com/story/inside-the-hack-that-exposed-syrias-security-failures/",
+            "author": "DANNY MAKKI",
+            "scraped_at": "2026-04-24T15:48:36.819482",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Hackers Are Posting the Claude Code Leak With Bonus Malware",
+            "url": "https://www.wired.com/story/security-news-this-week-hackers-are-posting-the-claude-code-leak-with-bonus-malware/",
+            "author": "ANDY GREENBERG, DELL CAMERON, MADDY VARNER, AND ANDREW COUTS",
+            "scraped_at": "2026-04-24T15:48:36.933526",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Meta Pauses Work With Mercor After Data Breach Puts AI Industry Secrets at Risk",
+            "url": "https://www.wired.com/story/meta-pauses-work-with-mercor-after-data-breach-puts-ai-industry-secrets-at-risk/",
+            "author": "MAXWELL ZEFF, ZO\u00cb SCHIFFER, AND LILY HAY NEWMAN",
+            "scraped_at": "2026-04-24T15:48:37.023959",
+            "source": "Wired.com"
+        },
+        {
+            "title": "CBP Facility Codes Sure Seem to Have Leaked Via Online Flashcards",
+            "url": "https://www.wired.com/story/cbp-facility-codes-sure-seem-to-have-leaked-via-online-flashcards/",
+            "author": "SAMMY SUSSMAN",
+            "scraped_at": "2026-04-24T15:48:37.125607",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Uncanny Valley: Iran\u2019s Threats on US Tech, Trump\u2019s Plans for Midterms, and Polymarket\u2019s Pop-up Flop",
+            "url": "https://www.wired.com/story/uncanny-valley-podcast-iran-targets-us-tech-polymarket-pop-up-trump-midterms/",
+            "author": "BRIAN BARRETT, ZO\u00cb SCHIFFER, LEAH FEIGER, MAKENA KELLY, AND KATE KNIBBS",
+            "scraped_at": "2026-04-24T15:48:37.272086",
+            "source": "Wired.com"
+        },
+        {
+            "title": "What Happens When a Nuclear Site Is Hit?",
+            "url": "https://www.wired.com/story/heres-what-can-happen-when-the-us-bombs-irans-nuclear-sites/",
+            "author": "JETHU ABRAHAM",
+            "scraped_at": "2026-04-24T15:48:37.360174",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Unmasking the Paramilitary Agents Behind Trump\u2019s Violent Immigration Crackdown",
+            "url": "https://www.wired.com/story/border-patrol-bortac-borstar-use-of-force-midway-blitz/",
+            "author": "ALI WINSTON AND MADDY VARNER",
+            "scraped_at": "2026-04-24T15:48:37.481863",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Apple Will Push Out Rare \u2018Backported\u2019 Patches to Protect iOS 18 Users From DarkSword Hacking Tool",
+            "url": "https://www.wired.com/story/apple-will-push-out-rare-backported-patches-to-protect-ios-18-users-from-darksword-hacking-tool/",
+            "author": "ANDY GREENBERG",
+            "scraped_at": "2026-04-24T15:48:37.588772",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Iran Threatens to Start Attacking Major US Tech Firms on April 1",
+            "url": "https://www.wired.com/story/iran-threatens-to-start-attacking-major-us-tech-firms-on-april-1/",
+            "author": "DELL CAMERON AND LOUISE MATSAKIS",
+            "scraped_at": "2026-04-24T15:48:37.687159",
+            "source": "Wired.com"
+        },
+        {
+            "title": "The US Military\u2019s GPS Software Is an $8 Billion Mess",
+            "url": "https://www.wired.com/story/the-us-militarys-gps-software-is-an-8-billion-mess/",
+            "author": "STEPHEN CLARK, ARS TECHNICA",
+            "scraped_at": "2026-04-24T15:48:37.800270",
+            "source": "Wired.com"
+        },
+        {
+            "title": "The Broken System That Keeps Shipping Crews Stranded in the Strait of Hormuz",
+            "url": "https://www.wired.com/story/legal-loopholes-leave-shipping-crews-stranded-in-the-strait-of-hormuz/",
+            "author": "RUCHI KUMAR",
+            "scraped_at": "2026-04-24T15:48:37.905917",
+            "source": "Wired.com"
+        },
+        {
+            "title": "US Special Forces Soldier Arrested for Polymarket Bets on Maduro Raid",
+            "url": "https://www.wired.com/story/us-special-forces-soldier-allegedly-profited-off-of-maduro-capture-on-polymarket/",
+            "author": "KATE KNIBBS AND MADDY VARNER",
+            "scraped_at": "2026-04-24T15:49:42.288746",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Rednote Draws a Line Between China and the World",
+            "url": "https://www.wired.com/story/rednote-draws-a-line-between-china-and-the-world/",
+            "author": "ZEYI YANG AND LOUISE MATSAKIS",
+            "scraped_at": "2026-04-24T15:49:42.408164",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Apple\u2019s Next Chapter, SpaceX and Cursor Strike a Deal, and Palantir\u2019s Controversial Manifesto",
+            "url": "https://www.wired.com/story/uncanny-valley-podcast-apple-next-chapter-spacex-cursor-deal-palantir-manifesto/",
+            "author": "BRIAN BARRETT, ZO\u00cb SCHIFFER, AND LEAH FEIGER",
+            "scraped_at": "2026-04-24T15:49:42.491274",
+            "source": "Wired.com"
+        },
+        {
+            "title": "AI Drafting My Stories? Over My Dead Body",
+            "url": "https://www.wired.com/story/backchannel-the-problem-with-letting-ai-do-the-writing/",
+            "author": "STEVEN LEVY",
+            "scraped_at": "2026-04-24T15:49:42.599948",
+            "source": "Wired.com"
+        },
+        {
+            "title": "This Startup Wants You to Pay Up to Talk With AI Versions of Human Experts",
+            "url": "https://www.wired.com/story/onix-substack-ai-platform-therapy-medicine-nutrition/",
+            "author": "STEVEN LEVY",
+            "scraped_at": "2026-04-24T15:49:42.697037",
+            "source": "Wired.com"
+        },
+        {
+            "title": "John Perry Barlow, JFK Jr., and a Night of Grief I Can\u2019t Forget",
+            "url": "https://www.wired.com/story/jfk-jr-john-perry-barlow-friendship-love-story/",
+            "author": "STEVEN LEVY",
+            "scraped_at": "2026-04-24T15:49:42.754949",
+            "source": "Wired.com"
+        },
+        {
+            "title": "Apple Still Plans to Sell iPhones When It Turns 100",
+            "url": "https://www.wired.com/story/apple-50-year-anniversary-artificial-intelligence-iphone/",
+            "author": "STEVEN LEVY",
+            "scraped_at": "2026-04-24T15:49:42.821197",
+            "source": "Wired.com"
+        },
+        {
+            "title": "5 AI Models Tried to Scam Me. Some of Them Were Scary Good",
+            "url": "https://www.wired.com/story/ai-model-phishing-attack-cybersecurity/",
+            "author": "WILL KNIGHT",
+            "scraped_at": "2026-04-24T15:49:42.894027",
+            "source": "Wired.com"
+        },
+        {
+            "title": "AI Could Democratize One of Tech's Most Valuable Resources",
+            "url": "https://www.wired.com/story/ai-could-democratize-one-of-techs-most-valuable-resources/",
+            "author": "WILL KNIGHT",
+            "scraped_at": "2026-04-24T15:49:42.989229",
+            "source": "Wired.com"
+        },
+        {
+            "title": "The US Army Is Building Its Own Chatbot for Combat",
+            "url": "https://www.wired.com/story/army-developing-ai-system-victor-chatbot-soldiers/",
+            "author": "WILL KNIGHT",
+            "scraped_at": "2026-04-24T15:49:43.060750",
+            "source": "Wired.com"
+        },
+        {
+            "title": "AI Models Lie, Cheat, and Steal to Protect Other Models From Being Deleted",
+            "url": "https://www.wired.com/story/ai-models-lie-cheat-steal-protect-other-models-research/",
+            "author": "WILL KNIGHT",
+            "scraped_at": "2026-04-24T15:49:43.144784",
+            "source": "Wired.com"
+        }
+    ]
+}
